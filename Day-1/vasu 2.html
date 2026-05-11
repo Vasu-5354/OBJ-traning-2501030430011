@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Style Header</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+header{
+    background:#131921;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px 20px;
+    flex-wrap:wrap;
+}
+
+/* Logo */
+.logo img{
+    width:120px;
+}
+
+/* Search */
+.search-box{
+    flex:1;
+    display:flex;
+    margin:10px 20px;
+    max-width:600px;
+}
+
+.search-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    outline:none;
+}
+
+.search-box button{
+    padding:10px 15px;
+    background:#febd69;
+    border:none;
+    cursor:pointer;
+}
+
+/* Right Menu */
+.right-menu{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.right-menu a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Mobile */
+.menu-btn{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+    .search-box{
+        width:100%;
+        order:3;
+        margin:10px 0;
+    }
+
+    .right-menu{
+        display:none;
+        width:100%;
+        flex-direction:column;
+        background:#232f3e;
+        padding:15px;
+    }
+
+    .right-menu.active{
+        display:flex;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="1.png" alt="Logo">
+    </div>
+
+    <div class="search-box">
+        <input type="text" >
+        <button>Search</button>
+    </div>
+
+    <div class="right-menu" id="menu">
+        <a href="#">Account</a>
+        <a href="#">Orders</a>
+        <a href="#">Cart 🛒</a>
+    </div>
+
+   
+</body>
+</html>
