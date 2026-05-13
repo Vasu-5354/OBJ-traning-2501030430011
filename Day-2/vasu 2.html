@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Style Header</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+header{
+    background:#131921;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px 20px;
+    flex-wrap:wrap;
+}
+
+/* Logo */
+.logo img{
+    width:120px;
+}
+
+/* Search */
+.search-box{
+    flex:1;
+    display:flex;
+    margin:10px 20px;
+    max-width:600px;
+}
+
+.search-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    outline:none;
+}
+
+.search-box button{
+    padding:10px 15px;
+    background:#febd69;
+    border:none;
+    cursor:pointer;
+}
+
+/* Right Menu */
+.right-menu{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.right-menu a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Slider */
+.slider{
+    width:100%;
+    height:400px;
+    overflow:hidden;
+}
+
+.slider img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .search-box{
+        width:100%;
+        order:3;
+        margin:10px 0;
+    }
+
+    .right-menu{
+        width:100%;
+        justify-content:center;
+        margin-top:10px;
+    }
+
+    .slider{
+        height:250px;
+    }
+}
+/* Product Section */
+.product-section{
+    display:flex;
+    justify-content:space-between;
+    gap:20px;
+    padding:20px;
+    background:#f3f3f3;
+    flex-wrap:wrap;
+}
+
+.product-box{
+    background:white;
+    width:32%;
+    padding:15px;
+}
+
+.product-box h2{
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.item{
+    text-align:center;
+}
+
+.item img{
+    width:100%;
+    height:150px;
+    object-fit:contain;   /* full image show */
+    background:white;
+    padding:5px;
+}
+
+.item p{
+    font-size:14px;
+    margin-top:5px;
+}
+
+.product-box a{
+    display:block;
+    margin-top:15px;
+    color:#007185;
+    text-decoration:none;
+}
+
+/* Mobile */
+@media(max-width:768px){
+    .product-box{
+        width:100%;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="C:\Users\vasus\OneDrive\Desktop\obj\img/1.png" alt="Logo">
+    </div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search products">
+        <button>Search</button>
+    </div>
+
+    <div class="right-menu">
+        <a href="#">Account</a>
+        <a href="#">Orders</a>
+        <a href="#">Cart</a>
+    </div>
+</header>
+
+<div class="slider">
+    <img src="C:\Users\vasus\OneDrive\Desktop\obj\img\2.png" alt="offer">
+</div>
+<div>
+<!-- Product Section -->
+<div class="product-section">
+
+    <div class="product-box">
+        <h2>Deals on  smartphones</h2>
+
+        <div class="product-grid">
+            <div class="item">
+                <img src="C:\Users\vasus\OneDrive\Desktop\obj\img\p1.png" alt="16"> </img>
+                <p>Applle 16 | Starting ₹65,000</p>
+            </div>
+
+            <div class="item">
+                <img src="C:\Users\vasus\OneDrive\Desktop\obj\img\p2.png" alt="samsung">
+                <p> Samsung S24 Ultra | Starting ₹99,900</p>
+            </div>
+
+            <div class="item">
+                <img src="C:\Users\vasus\OneDrive\Desktop\obj\img\p3.png" alt="fold">
+                <p>samsung Fold 6 | Starting ₹1,88,999</p>
+            </div>
+
+            <div class="item">
+                <img src="C:\Users\vasus\OneDrive\Desktop\obj\img\p4.png" alt="iqoo">
+                <p>iQOO | Starting ₹13,499</p>
+            </div>
+        </div>
+
+        <a href="#">See all offers</a>
+    </div>
+
+
+    <div class="product-box">
+        <h2>Shop by price | Deals on top Laptop </h2>
+
+        <div class="product-grid">
+            <div class="item">
+                <img src="C:\Users\vasus\OneDrive\Desktop\obj\img\p5.png" alt="dell">
+                <p>Dell  | Starting ₹58,999</p>
+            </div>
+
+            <div class="item">
+                <img src="C:\Users\vasus\OneDrive\Desktop\obj\img\p6.png"alt="lenovo">
+                <p>Lenovo | Starting ₹60,499</p>
+            </div>
+
+            <div class="item">
+                <img src="C:\Users\vasus\OneDrive\Desktop\obj\img\p7.png" alt="premium">
+                <p>HP | Starting ₹75,499</p>
+            </div>
+
+            <div class="item">
+                <img src="C:\Users\vasus\OneDrive\Desktop\obj\img\p8.png" alt="ultra-premium">
+                <p>ASUS | Starting ₹1,42,999</p>
+            </div>
+        </div>
+
+        <a href="#">See all offers</a>
+    </div>
+
+
+    <div class="product-box">
+        <h2>Up to 80% off | Home, kitchen & more</h2>
+
+        <div class="product-grid">
+            <div class="item">
+                <img src="img/p9.jpg">
+                <p>Kitchen essentials</p>
+            </div>
+
+            <div class="item">
+                <img src="img/p10.jpg">
+                <p>Home decor</p>
+            </div>
+
+            <div class="item">
+                <img src="img/p11.jpg">
+                <p>Furniture</p>
+            </div>
+
+            <div class="item">
+                <img src="img/p12.jpg">
+                <p>Home improvement</p>
+            </div>
+        </div>
+
+        <a href="#">See all deals</a>
+    </div>
+
+</div>
+</body>
+</html>
